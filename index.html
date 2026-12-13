@@ -32,6 +32,19 @@ a{color:var(--gold2)}a:hover{color:var(--hi)}
 .alt{background:var(--bg2)}
 h2{margin:0;font:400 clamp(30px,4.2vw,50px)/1.08 var(--hd);color:var(--hi);text-wrap:balance}
 h3{margin:0;font-family:var(--hd);font-weight:400}
+#winter{background:linear-gradient(180deg,rgba(40,60,110,.22),rgba(10,14,22,0))}
+#winter .kick{color:#bfe0ff}
+.wgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;margin-top:26px;align-items:start}
+.wsteps{list-style:none;margin:0;padding:0;display:grid;gap:10px}.wsteps li{display:grid;grid-template-columns:38px minmax(0,1fr);gap:12px;align-items:start;padding:12px 14px;border:1px solid rgba(191,224,255,.22);background:rgba(20,32,52,.55)}
+.wsteps b{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border:1px solid rgba(191,224,255,.5);border-radius:50%;color:#cfe6ff;font:16px var(--mono)}
+.wfl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:18px 0 0}.wfl div{padding:10px 6px;text-align:center;border:1px solid rgba(191,224,255,.22);background:rgba(20,32,52,.55)}.wfl b{display:block;font:24px var(--hd);color:#cfe6ff}.wfl span{font-size:13px;color:var(--soft)}
+.wshot{margin:0}.wshot img{width:100%;height:auto;border:1px solid rgba(191,224,255,.3)}.wshot figcaption{margin-top:6px;font:13px var(--mono);color:var(--soft)}
+.wprz{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:18px}.wprz>div{display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 8px;text-align:center;border:1px solid rgba(191,224,255,.22);background:rgba(20,32,52,.55)}
+.wprz b{font:22px var(--hd);color:#cfe6ff;display:flex;align-items:center;gap:5px}.wprz b img{width:18px;height:18px}.wprz .pic{height:78px;display:flex;align-items:center;justify-content:center}.wprz .pic img{max-height:78px;max-width:100%;height:auto;width:auto}
+.wprz span{font-size:13px;color:var(--ink)}.wprz .sec{border-color:rgba(236,201,75,.6)}.wprz .sec b,.wprz .sec .q{color:var(--gold2)}.wprz .q{font:52px var(--hd)}
+.wach{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}.wach img{width:64px;height:64px}.wach .fr{width:72px;height:72px}
+@media(max-width:900px){.wgrid{grid-template-columns:minmax(0,1fr)}.wprz{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.wfl{grid-template-columns:repeat(2,minmax(0,1fr))}.wprz{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .kick{display:flex;align-items:center;gap:10px;font:15px var(--mono);color:var(--pda);margin-bottom:14px}
 .kick::before{content:"";width:8px;height:8px;background:var(--pda);box-shadow:0 0 10px var(--pda)}
 .lead{max-width:680px;color:var(--soft);font-size:18px;margin:16px 0 0}
@@ -387,7 +400,7 @@ background:repeating-linear-gradient(135deg,rgba(212,172,28,.07) 0 14px,transpar
   <div class="hd">
     <a class="lg" href="#top" aria-label="Зона резонанса — наверх"><img src="img/logo.webp" alt="Зона резонанса" width="120" height="36"></a>
     <nav class="top" aria-label="Разделы">
-      <a href="#demo" data-t="n0">Демо</a><a href="#factions" data-t="n1">Фракции</a><a href="#emission" data-t="n2">Выброс</a><a href="#map" data-t="n3">Карта</a><a href="#campaign" data-t="n4">Кампания</a><a href="#army" data-t="n5">Армия</a><a href="#buildings" data-t="n6">Постройки</a><a href="#artifacts" data-t="n7">Артефакты</a>
+      <a href="#demo" data-t="n0">Демо</a><a href="#winter" data-t="nw">Зимний Выброс</a><a href="#factions" data-t="n1">Фракции</a><a href="#emission" data-t="n2">Выброс</a><a href="#map" data-t="n3">Карта</a><a href="#campaign" data-t="n4">Кампания</a><a href="#army" data-t="n5">Армия</a><a href="#buildings" data-t="n6">Постройки</a><a href="#artifacts" data-t="n7">Артефакты</a>
     </nav>
     <div class="tools">
       <button class="tbtn" id="snd" aria-pressed="false" aria-label="Музыка из игры"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span data-t="music">Музыка</span></button>
@@ -426,7 +439,7 @@ background:repeating-linear-gradient(135deg,rgba(212,172,28,.07) 0 14px,transpar
   <div class="strike" data-t="strike">кликните — вызовите Выброс</div>
   <div class="hint" aria-hidden="true"><span data-t="scroll">ВНИЗ</span><i></i></div>
 </section>
-<div class="ticker" aria-hidden="true"><div class="tr"><span data-t="tk1">ВНИМАНИЕ: ВЫБРОС</span><span data-t="tk2">НАЙДИТЕ УКРЫТИЕ</span><span data-t="tk3">ДЕМО-ВЕРСИЯ УЖЕ В СЕТИ</span><span data-t="tk4">ТРИ ФРАКЦИИ · ОДНА ЗОНА</span><span data-t="tk5">11 ЛОКАЦИЙ ОТ ДИТЯТОК ДО ЧАЭС</span><span data-t="tk1">ВНИМАНИЕ: ВЫБРОС</span><span data-t="tk2">НАЙДИТЕ УКРЫТИЕ</span><span data-t="tk3">ДЕМО-ВЕРСИЯ УЖЕ В СЕТИ</span><span data-t="tk4">ТРИ ФРАКЦИИ · ОДНА ЗОНА</span><span data-t="tk5">11 ЛОКАЦИЙ ОТ ДИТЯТОК ДО ЧАЭС</span></div></div>
+<div class="ticker" aria-hidden="true"><div class="tr"><span data-t="tk1">ВНИМАНИЕ: ВЫБРОС</span><span data-t="tk2">НАЙДИТЕ УКРЫТИЕ</span><span data-t="tk3">ДЕМО-ВЕРСИЯ УЖЕ В СЕТИ</span><span data-t="tkw">21–31 ДЕКАБРЯ: ЗИМНИЙ ВЫБРОС</span><span data-t="tk4">ТРИ ФРАКЦИИ · ОДНА ЗОНА</span><span data-t="tk5">11 ЛОКАЦИЙ ОТ ДИТЯТОК ДО ЧАЭС</span><span data-t="tk1">ВНИМАНИЕ: ВЫБРОС</span><span data-t="tk2">НАЙДИТЕ УКРЫТИЕ</span><span data-t="tk3">ДЕМО-ВЕРСИЯ УЖЕ В СЕТИ</span><span data-t="tkw">21–31 ДЕКАБРЯ: ЗИМНИЙ ВЫБРОС</span><span data-t="tk4">ТРИ ФРАКЦИИ · ОДНА ЗОНА</span><span data-t="tk5">11 ЛОКАЦИЙ ОТ ДИТЯТОК ДО ЧАЭС</span></div></div>
 
 <section class="band" id="demo">
   <div class="wrap demo">
@@ -443,6 +456,45 @@ background:repeating-linear-gradient(135deg,rgba(212,172,28,.07) 0 14px,transpar
       <div class="note"><span data-t="dnote">Windows</span> · <a href="#specs" data-t="dspec">системные требования ↓</a></div>
     </div>
     <div class="shot"><img src="img/g_dolg_base_full.webp" alt="Кадр из демо: база Заслона с интерфейсом игры" loading="lazy" width="1600" height="900"><span data-t="ingame">кадр из игры</span></div>
+  </div>
+</section>
+
+<section class="band" id="winter">
+  <div class="wrap">
+    <div class="kick" data-t="wk">Событие · 21–31 декабря 2026</div>
+    <h2 data-t="wh">«Зимний Выброс»: посылки с Большой Земли</h2>
+    <p class="lead" data-t="wl">Одиннадцать дней в демо: снег, сине-фиолетовый Выброс и подарочные коробки, за которые дерутся все. Событие идёт в свободной игре со снегом, даже небольшим, на всех картах, 1 на 1 и 2 на 2.</p>
+    <div class="wgrid">
+      <div>
+        <ol class="wsteps">
+          <li><b>1</b><span data-t="ws1">После каждого Выброса падают 3–5 подарочных коробок — в стороне от баз, ближе к центру. На миникарте они отмечены снежинкой.</span></li>
+          <li><b>2</b><span data-t="ws2">Отряд стоит у коробки 5 секунд, и рядом нет врага — коробка открыта.</span></li>
+          <li><b>3</b><span data-t="ws3">Компьютер тоже идёт за коробками — после Выброса бой в центре карты.</span></li>
+        </ol>
+        <div class="wfl">
+          <div><b>+1</b><span data-t="wf1">открыл коробку</span></div>
+          <div><b>+1</b><span data-t="wf2">пережил Выброс</span></div>
+          <div><b>+3</b><span data-t="wf3">победа</span></div>
+          <div><b>+2</b><span data-t="wf4">окошко календаря</span></div>
+        </div>
+        <p class="note" data-t="wcal">В главном меню — окно события со снежинками и адвент-календарём: каждый день открывается новое окошко с запиской из Зоны.</p>
+      </div>
+      <figure class="wshot"><img src="img/w/blue.webp" alt="Синий Выброс над заснеженной Зоной" loading="lazy" width="1280" height="495"><figcaption data-t="wcap">Синий Выброс над заснеженной Зоной · кадр из игры</figcaption></figure>
+    </div>
+    <h3 style="margin-top:34px" data-t="wph">Призы за снежинки</h3>
+    <div class="wprz">
+      <div><b>1 <img src="img/w/flake.webp" alt="" width="18" height="18"></b><div class="pic"><img src="img/w/ushanka.webp" alt="" width="78" height="78" loading="lazy"></div><span data-t="wp1">Аватар «Боец в ушанке»</span></div>
+      <div><b>5 <img src="img/w/flake.webp" alt="" width="18" height="18"></b><div class="pic"><img src="img/w/winter_zone.webp" alt="" width="640" height="160" loading="lazy"></div><span data-t="wp2">Визитка «Зимняя Зона»</span></div>
+      <div><b>10 <img src="img/w/flake.webp" alt="" width="18" height="18"></b><div class="pic"><img src="img/w/f_winter_ice.webp" alt="" width="78" height="78" loading="lazy"></div><span data-t="wp3">Титул «Пережил Зимний Выброс» и ледяная рамка</span></div>
+      <div><b>15 <img src="img/w/flake.webp" alt="" width="18" height="18"></b><div class="pic"><img src="img/w/w_snowflake.webp" alt="" width="78" height="78" loading="lazy"></div><span data-t="wp4">Достижение «Зимний Выброс 2026»</span></div>
+      <div><b>20 <img src="img/w/flake.webp" alt="" width="18" height="18"></b><div class="pic"><img src="img/w/winter_storm.webp" alt="" width="640" height="160" loading="lazy"></div><span data-t="wp5">Редкая визитка «Красный Выброс»</span></div>
+      <div class="sec"><b>25 <img src="img/w/flake.webp" alt="" width="18" height="18"></b><div class="pic"><span class="q">?</span></div><span data-t="wp6">Секретный приз</span></div>
+    </div>
+    <p class="note" style="margin-top:22px" data-t="wach">Ещё семь достижений события — за коробки, пережитые Выбросы, календарь и победу ночью. За некоторые — рамки и визитка с ёлкой.</p>
+    <div class="wach" aria-hidden="true">
+      <img src="img/w/w_tower.webp" alt="" loading="lazy" width="64" height="64"><img src="img/w/w_gift.webp" alt="" loading="lazy" width="64" height="64"><img src="img/w/w_lightning.webp" alt="" loading="lazy" width="64" height="64"><img src="img/w/w_rad.webp" alt="" loading="lazy" width="64" height="64"><img src="img/w/w_door.webp" alt="" loading="lazy" width="64" height="64"><img src="img/w/w_tree.webp" alt="" loading="lazy" width="64" height="64"><img src="img/w/w_lantern.webp" alt="" loading="lazy" width="64" height="64">
+      <img class="fr" src="img/w/f_winter_storm.webp" alt="" loading="lazy" width="72" height="72"><img class="fr" src="img/w/f_winter_garland.webp" alt="" loading="lazy" width="72" height="72">
+    </div>
   </div>
 </section>
 
@@ -626,7 +678,8 @@ background:repeating-linear-gradient(135deg,rgba(212,172,28,.07) 0 14px,transpar
       <h3 data-t="rtl">Дорожная карта</h3>
       <ul>
         <li class="done"><span class="dot"></span><div><b data-t="r1">Демо — уже в сети</b><small data-t="r1n">8 декабря 2026 · VK Play</small></div></li>
-        <li class="now"><span class="dot"></span><div><b data-t="r2">Полная версия</b><small data-t="r2n">12 января 2027 · вся кампания, 3 фракции, 11 карт</small></div></li>
+        <li class="now"><span class="dot"></span><div><b data-t="rw">Событие «Зимний Выброс»</b><small data-t="rwn">21–31 декабря 2026 · снег, коробки, снежинки и призы</small></div></li>
+        <li class="next"><span class="dot"></span><div><b data-t="r2">Полная версия</b><small data-t="r2n">12 января 2027 · вся кампания, 3 фракции, 11 карт</small></div></li>
         <li class="next"><span class="dot"></span><div><b data-t="r3">После релиза</b><small data-t="r3n">сетевая игра, выход в Steam</small></div></li>
       </ul>
     </aside>
@@ -677,7 +730,12 @@ const $=s=>document.querySelector(s);
 let lang='ru';
 const L=o=>o[lang]??o.ru;
 
-const EN={vk:'Open on VK Play',pvl:'Privacy',ckt:'This site uses cookies and Yandex Metrica to count visits. Analytics turns on only with your consent.',ckm:'Details',cky:'Accept',ckn:'Decline',pvh:'Privacy',pv1:'This site does not collect names, emails or other contact details.',pv2:'With your consent, Yandex Metrica is enabled (Yandex LLC, data stored in Russia). It sets cookies and receives technical data: IP address, device and browser type, sections viewed and clicks, referral source. This helps us understand how many people visit and what interests them. Session recording (Webvisor) is off.',pv3:'Without consent Metrica is not loaded. You can change your choice at any time with the buttons below; Metrica cookies can be deleted in your browser settings.',n0:'Demo',n1:'Factions',n2:'Emission',n3:'Map',n4:'Campaign',n5:'Army',n6:'Buildings',n7:'Artifacts',music:'Music',
+const EN={vk:'Open on VK Play',nw:'Winter Emission',tkw:'DEC 21–31: WINTER EMISSION',wk:'Event · December 21–31, 2026',wh:'"Winter Emission": parcels from the Mainland',
+wl:'Eleven days in the demo: snow, a blue-violet Emission and gift boxes everyone fights over. The event runs in skirmish with snow, even light snow, on all maps, 1v1 and 2v2.',
+ws1:'After every Emission 3–5 gift boxes drop away from the bases, closer to the center. They are marked with a snowflake on the minimap.',ws2:'Keep a squad at a box for 5 seconds with no enemy nearby and the box opens.',ws3:'The computer goes for the boxes too — after the Emission the fight is in the middle of the map.',
+wf1:'opened a box',wf2:'survived an Emission',wf3:'victory',wf4:'calendar window',wcal:'The main menu has an event window with your snowflakes and an advent calendar: a new window opens every day with a note from the Zone.',
+wcap:'A blue Emission over the snowy Zone · in-game shot',wph:'Snowflake prizes',wp1:'Avatar "Fighter in an ushanka"',wp2:'Calling card "Winter Zone"',wp3:'Title "Survived the Winter Emission" and the ice frame',wp4:'Achievement "Winter Emission 2026"',wp5:'Rare calling card "Red Emission"',wp6:'Secret prize',
+wach:'Seven more event achievements — for boxes, survived Emissions, the calendar and a night victory. Some of them give frames and a fir-tree calling card.',rw:'"Winter Emission" event',rwn:'December 21–31, 2026 · snow, boxes, snowflakes and prizes',pvl:'Privacy',ckt:'This site uses cookies and Yandex Metrica to count visits. Analytics turns on only with your consent.',ckm:'Details',cky:'Accept',ckn:'Decline',pvh:'Privacy',pv1:'This site does not collect names, emails or other contact details.',pv2:'With your consent, Yandex Metrica is enabled (Yandex LLC, data stored in Russia). It sets cookies and receives technical data: IP address, device and browser type, sections viewed and clicks, referral source. This helps us understand how many people visit and what interests them. Session recording (Webvisor) is off.',pv3:'Without consent Metrica is not loaded. You can change your choice at any time with the buttons below; Metrica cookies can be deleted in your browser settings.',n0:'Demo',n1:'Factions',n2:'Emission',n3:'Map',n4:'Campaign',n5:'Army',n6:'Buildings',n7:'Artifacts',music:'Music',
 tag:'Real-time strategy in the Exclusion Zone. Three factions, mutants, artifacts — and an Emission that burns everyone who failed to reach shelter.',
 facts:'Barrier campaign · 11 locations · 1v1 and 2v2 · online play',cta1:'DEMO',cta2:'Trailer',p1:'PDA · Zone network',p2:'Dityatki · 2013',until:'Full release · January 12',emit:'WHAT\'S IN THE DEMO ↓',cu1:'days',cu2:'hours',cu3:'minutes',cu4:'seconds',
 k0:'Demo version',dh:'The first three missions and five maps — free',d1:'Barrier campaign missions: "Rookie at the Perimeter", "Signal from the Swamps", "Rassokha"',
