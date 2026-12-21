@@ -457,7 +457,7 @@ background:repeating-linear-gradient(135deg,rgba(212,172,28,.07) 0 14px,transpar
       <div class="ctas"><a class="btn gold" href="https://vkplay.ru/play/game/resonance-zone-52133/?mt_link_id=udvof3" target="_blank" rel="noopener" data-t="dl">Демо доступна</a><a class="btn ghost" href="https://vk.ru/resonance_zone" target="_blank" rel="noopener" data-t="dn">Новости ВКонтакте</a></div>
       <div class="note"><span data-t="dnote">Windows</span> · <a href="#specs" data-t="dspec">системные требования ↓</a></div>
     </div>
-    <div class="shot"><img src="img/g_dolg_base_full.webp?v=1617" alt="Кадр из игры: база Заслона" loading="lazy" width="1600" height="900"><span data-t="ingame">кадр из игры</span></div>
+    <div class="shot"><img src="img/g_dolg_base_full.webp?v=2116" alt="Кадр из игры: база Заслона" loading="lazy" width="1600" height="900"><span data-t="ingame">кадр из игры</span></div>
   </div>
 </section>
 
@@ -536,13 +536,13 @@ background:repeating-linear-gradient(135deg,rgba(212,172,28,.07) 0 14px,transpar
     <div class="emgrid">
       <div>
         <div class="cmp" id="cmp">
-          <img src="img/em_before.webp" alt="База Заслона перед Выбросом" width="1600" height="620">
-          <img class="top" src="img/em_during.webp" alt="Та же база во время Выброса" width="1600" height="620">
+          <img src="img/em_before.webp?v=2116" alt="База Заслона перед Выбросом" width="1600" height="620">
+          <img class="top" src="img/em_during.webp?v=2116" alt="Та же база во время Выброса" width="1600" height="620">
           <div class="bar"></div>
-          <span class="lb a" data-t="cb1">за минуту до</span><span class="lb b" data-t="cb2">Выброс</span>
+          <span class="lb a" data-t="cb1">перед Выбросом</span><span class="lb b" data-t="cb2">Выброс</span>
           <input type="range" min="0" max="100" value="50" id="cmpr" aria-label="Сравнить кадры до и во время Выброса">
         </div>
-        <div class="after"><img src="img/em_after.webp" alt="После Выброса: на открытом месте остались тела" loading="lazy" width="1600" height="620"><span class="note" style="margin:0" data-t="aft">После: на открытом месте остался тот, кто не успел. Кадры сняты в демо-версии.</span></div>
+        <div class="after"><img src="img/em_after.webp?v=2116" alt="После Выброса: на открытом месте остались тела" loading="lazy" width="1600" height="620"><span class="note" style="margin:0" data-t="aft">После: на открытом месте остался тот, кто не успел. Кадры из полной версии.</span></div>
       </div>
       <ul class="tl">
         <li><b data-t="t1">9:00</b><span data-t="t1d">первый Выброс. Дальше каждые 7 минут (можно чаще, реже или выключить).</span></li>
@@ -749,7 +749,7 @@ za:'BARRIER',zd:'Soldiers of the Perimeter. Formation, armour and heavy vehicles
 vo:'FREEHOLD',vd:'Free stalkers with their own laws and their own truth about the Zone. Fast, resourceful, deadly from ambush. Veter is one of them.',vp:'Economy: Freehold diggers gather loot faster',
 zv:'BELLRINGERS',zvd:'A brotherhood that hears a call from the heart of the Zone. They hold the Lelev warehouses and the Kopachi institute and speak through the "Voice from the bunker".',zvp:'They don\'t fear the Emission: while you hide, they advance',
 k2:'Emission',eh:'The sky turns red. Whoever is outside is dead.',el:'The main enemy is the Zone itself. The Emission comes on schedule, so you build shelters as much as barracks. Drag the slider.',
-cb1:'a minute before',cb2:'Emission',aft:'After: whoever didn\'t make it is still lying in the open. Shots taken in the demo.',
+cb1:'before',cb2:'Emission',aft:'After: whoever didn\'t make it is still lying in the open. Shots from the full version.',
 t1:'9:00',t1d:'the first Emission. Then every 7 minutes (more often, rarer or off).',t2:'−0:30',t2d:'siren and warning. Get your people into a bunker, cellar or building — each has its own capacity.',
 t3:'0:30',t3d:'the wave sweeps the map. Helicopters land and wait it out, infantry in the open dies.',t4:'after',t4d:'the anomalies shift and new artifacts appear. Whoever gets there first gets stronger.',
 k3:'PDA · Zone map',mh:'11 locations — from Dityatki to the sarcophagus',lg1:'in the demo',lg2:'in development',lg3:'the centre of the map is enlarged for clarity',
@@ -851,9 +851,9 @@ const AR=[
 const GAL=[
 {f:'g_dolg_base',full:'g_dolg_base_full',ru:'База Заслона: штаб, казармы, вертолётная площадка',en:'Barrier base: HQ, barracks, helipad'},
 {f:'g_svo_base',full:'g_svo_base_full',ru:'Лагерь Вольницы: штаб, лагерь, лазарет',en:'Freehold camp: HQ, camp, infirmary'},
+{f:'g_mono_base',full:'g_mono_base_full',ru:'Обитель Звонарей: колокольня, казарма послушников, вертолётная площадка',en:'Bellringers cloister: bell tower, novice barracks, helipad'},
 {f:'g_emission_town',full:'g_emission_town_full',ru:'Выброс над посёлком: все вне укрытий гибнут',en:'Emission over a settlement: everyone outside shelter dies'},
 {f:'g_lair',full:'g_lair_full',ru:'Логово мутантов уничтожено: +40 фрагментов',en:'Mutant lair destroyed: +40 fragments'},
-{f:'em_before',ru:'Штаб Заслона за минуту до Выброса',en:'Barrier HQ a minute before the Emission'},
 {f:'em_after',ru:'После волны',en:'After the wave'}];
 const ruText={};
 document.querySelectorAll('[data-t]').forEach(e=>ruText[e.dataset.t]=e.innerHTML);
@@ -896,7 +896,7 @@ function drawArts(){
   $('#arts').innerHTML=AR.map(a=>`<article class="ar" style="--ac:${a[1]}">${a[6]?'':`<span class="rare">${u.rare}</span>`}<div class="glow"><img src="img/art_${a[0]}.webp?v=1617" alt="" loading="lazy"></div><h3>${a[2+k]}</h3><p>${a[4+k]}</p><div class="src">${a[6]?`${u.from}: ${L(AN[a[6]])}`:u.after}</div></article>`).join('');
 }
 function drawGal(){
-  $('#gal').innerHTML=GAL.map((g,i)=>`<button data-g="${i}"><img src="img/${g.f}.webp?v=1617" alt="${esc(L(g))}" loading="lazy"><span>${esc(L(g))}</span></button>`).join('');
+  $('#gal').innerHTML=GAL.map((g,i)=>`<button data-g="${i}"><img src="img/${g.f}.webp?v=2116" alt="${esc(L(g))}" loading="lazy"><span>${esc(L(g))}</span></button>`).join('');
 }
 function setLang(l){
   lang=l;document.documentElement.lang=l;
@@ -910,7 +910,7 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('[data-i]');if(b){pick=+b.dataset.i;drawMap();return}
   const bf=e.target.closest('[data-bf]');if(bf){bfac=bf.dataset.bf;drawB();return}
   const t=e.target.closest('[data-tab]');if(t){tab=t.dataset.tab;drawUnits();return}
-  const g=e.target.closest('[data-g]');if(g){const x=GAL[+g.dataset.g];$('#lbimg').src=`img/${x.full||x.f}.webp?v=1617`;$('#lbimg').alt=L(x);$('#lbcap').textContent=L(x);open('#lbox');return}
+  const g=e.target.closest('[data-g]');if(g){const x=GAL[+g.dataset.g];$('#lbimg').src=`img/${x.full||x.f}.webp?v=2116`;$('#lbimg').alt=L(x);$('#lbcap').textContent=L(x);open('#lbox');return}
   if(e.target.closest('[data-close]')||e.target.classList.contains('modal'))closeAll();
 });
 $('#lang').onclick=()=>setLang(lang==='ru'?'en':'ru');
