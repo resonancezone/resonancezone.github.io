@@ -457,7 +457,7 @@ background:repeating-linear-gradient(135deg,rgba(212,172,28,.07) 0 14px,transpar
       <div class="ctas"><a class="btn gold" href="https://vkplay.ru/play/game/resonance-zone-52133/?mt_link_id=udvof3" target="_blank" rel="noopener" data-t="dl">Демо доступна</a><a class="btn ghost" href="https://vk.ru/resonance_zone" target="_blank" rel="noopener" data-t="dn">Новости ВКонтакте</a></div>
       <div class="note"><span data-t="dnote">Windows</span> · <a href="#specs" data-t="dspec">системные требования ↓</a></div>
     </div>
-    <div class="shot"><img src="img/g_dolg_base_full.webp?v=2116" alt="Кадр из игры: база Заслона" loading="lazy" width="1600" height="900"><span data-t="ingame">кадр из игры</span></div>
+    <div class="shot"><img src="img/g_dolg_base_full.webp?v=2119" alt="Кадр из игры: база Заслона" loading="lazy" width="1600" height="900"><span data-t="ingame">кадр из игры</span></div>
   </div>
 </section>
 
@@ -536,13 +536,13 @@ background:repeating-linear-gradient(135deg,rgba(212,172,28,.07) 0 14px,transpar
     <div class="emgrid">
       <div>
         <div class="cmp" id="cmp">
-          <img src="img/em_before.webp?v=2116" alt="База Заслона перед Выбросом" width="1600" height="620">
-          <img class="top" src="img/em_during.webp?v=2116" alt="Та же база во время Выброса" width="1600" height="620">
+          <img src="img/em_before.webp?v=2119" alt="База Заслона перед Выбросом" width="1600" height="620">
+          <img class="top" src="img/em_during.webp?v=2119" alt="Та же база во время Выброса" width="1600" height="620">
           <div class="bar"></div>
           <span class="lb a" data-t="cb1">перед Выбросом</span><span class="lb b" data-t="cb2">Выброс</span>
           <input type="range" min="0" max="100" value="50" id="cmpr" aria-label="Сравнить кадры до и во время Выброса">
         </div>
-        <div class="after"><img src="img/em_after.webp?v=2116" alt="После Выброса: на открытом месте остались тела" loading="lazy" width="1600" height="620"><span class="note" style="margin:0" data-t="aft">После: на открытом месте остался тот, кто не успел. Кадры из полной версии.</span></div>
+        <div class="after"><img src="img/em_after.webp?v=2119" alt="После Выброса: на открытом месте остались тела" loading="lazy" width="1600" height="620"><span class="note" style="margin:0" data-t="aft">После: на открытом месте остался тот, кто не успел. Кадры из полной версии.</span></div>
       </div>
       <ul class="tl">
         <li><b data-t="t1">9:00</b><span data-t="t1d">первый Выброс. Дальше каждые 7 минут (можно чаще, реже или выключить).</span></li>
@@ -897,7 +897,7 @@ function drawArts(){
   $('#arts').innerHTML=AR.map(a=>`<article class="ar" style="--ac:${a[1]}">${a[6]?'':`<span class="rare">${u.rare}</span>`}<div class="glow"><img src="img/art_${a[0]}.webp?v=1617" alt="" loading="lazy"></div><h3>${a[2+k]}</h3><p>${a[4+k]}</p><div class="src">${a[6]?`${u.from}: ${L(AN[a[6]])}`:u.after}</div></article>`).join('');
 }
 function drawGal(){
-  $('#gal').innerHTML=GAL.map((g,i)=>`<button data-g="${i}"><img src="img/${g.f}.webp?v=2116" alt="${esc(L(g))}" loading="lazy"><span>${esc(L(g))}</span></button>`).join('');
+  $('#gal').innerHTML=GAL.map((g,i)=>`<button data-g="${i}"><img src="img/${g.f}.webp?v=2119" alt="${esc(L(g))}" loading="lazy"><span>${esc(L(g))}</span></button>`).join('');
 }
 function setLang(l){
   lang=l;document.documentElement.lang=l;
@@ -911,7 +911,7 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('[data-i]');if(b){pick=+b.dataset.i;drawMap();return}
   const bf=e.target.closest('[data-bf]');if(bf){bfac=bf.dataset.bf;drawB();return}
   const t=e.target.closest('[data-tab]');if(t){tab=t.dataset.tab;drawUnits();return}
-  const g=e.target.closest('[data-g]');if(g){const x=GAL[+g.dataset.g];$('#lbimg').src=`img/${x.full||x.f}.webp?v=2116`;$('#lbimg').alt=L(x);$('#lbcap').textContent=L(x);open('#lbox');return}
+  const g=e.target.closest('[data-g]');if(g){const x=GAL[+g.dataset.g];$('#lbimg').src=`img/${x.full||x.f}.webp?v=2119`;$('#lbimg').alt=L(x);$('#lbcap').textContent=L(x);open('#lbox');return}
   if(e.target.closest('[data-close]')||e.target.classList.contains('modal'))closeAll();
 });
 $('#lang').onclick=()=>setLang(lang==='ru'?'en':'ru');
